@@ -16,6 +16,41 @@ enum custom_keycodes {
   ST_MACRO_4,
   ST_MACRO_5,
   ST_MACRO_6,
+  COMBO_POS_0,
+  COMBO_POS_1,
+  COMBO_POS_2,
+  COMBO_POS_3,
+  COMBO_POS_4,
+  COMBO_POS_5,
+  COMBO_POS_7,
+  COMBO_POS_8,
+  COMBO_POS_9,
+  COMBO_POS_10,
+  COMBO_POS_11,
+  COMBO_POS_14,
+  COMBO_POS_15,
+  COMBO_POS_16,
+  COMBO_POS_17,
+  COMBO_POS_19,
+  COMBO_POS_20,
+  COMBO_POS_21,
+  COMBO_POS_22,
+  COMBO_POS_23,
+  COMBO_POS_27,
+  COMBO_POS_28,
+  COMBO_POS_29,
+  COMBO_POS_33,
+  COMBO_POS_34,
+  COMBO_POS_38,
+  COMBO_POS_39,
+  COMBO_POS_40,
+  COMBO_POS_41,
+  COMBO_POS_44,
+  COMBO_POS_45,
+  COMBO_POS_46,
+  COMBO_POS_47,
+  COMBO_POS_50,
+  COMBO_POS_51,
 };
 
 
@@ -25,71 +60,71 @@ enum tap_dance_codes {
   DANCE_1,
 };
 
-#define DUAL_FUNC_0 LT(6, KC_Z)
-#define DUAL_FUNC_1 LT(11, KC_T)
-#define DUAL_FUNC_2 LT(13, KC_F1)
-#define DUAL_FUNC_3 LT(5, KC_U)
-#define DUAL_FUNC_4 LT(14, KC_Q)
-#define DUAL_FUNC_5 LT(10, KC_F12)
-#define DUAL_FUNC_6 LT(1, KC_H)
-#define DUAL_FUNC_7 LT(14, KC_F1)
-#define DUAL_FUNC_8 LT(9, KC_F16)
-#define DUAL_FUNC_9 LT(14, KC_3)
-#define DUAL_FUNC_10 LT(1, KC_F11)
-#define DUAL_FUNC_11 LT(10, KC_O)
-#define DUAL_FUNC_12 LT(5, KC_F21)
-#define DUAL_FUNC_13 LT(7, KC_F5)
-#define DUAL_FUNC_14 LT(5, KC_S)
-#define DUAL_FUNC_15 LT(12, KC_B)
-#define DUAL_FUNC_16 LT(11, KC_I)
-#define DUAL_FUNC_17 LT(14, KC_F10)
-#define DUAL_FUNC_18 LT(11, KC_F8)
-#define DUAL_FUNC_19 LT(4, KC_F12)
-#define DUAL_FUNC_20 LT(6, KC_F4)
-#define DUAL_FUNC_21 LT(6, KC_0)
-#define DUAL_FUNC_22 LT(6, KC_I)
-#define DUAL_FUNC_23 LT(6, KC_F16)
-#define DUAL_FUNC_24 LT(11, KC_F16)
-#define DUAL_FUNC_25 LT(13, KC_C)
-#define DUAL_FUNC_26 LT(15, KC_F3)
-#define DUAL_FUNC_27 LT(11, KC_R)
-#define DUAL_FUNC_28 LT(4, KC_F14)
-#define DUAL_FUNC_29 LT(4, KC_M)
-#define DUAL_FUNC_30 LT(8, KC_H)
-#define DUAL_FUNC_31 LT(7, KC_F21)
-#define DUAL_FUNC_32 LT(13, KC_2)
-#define DUAL_FUNC_33 LT(4, KC_7)
-#define DUAL_FUNC_34 LT(9, KC_L)
-#define DUAL_FUNC_35 LT(2, KC_4)
-#define DUAL_FUNC_36 LT(8, KC_Y)
-#define DUAL_FUNC_37 LT(7, KC_H)
-#define DUAL_FUNC_38 LT(8, KC_F15)
-#define DUAL_FUNC_39 LT(1, KC_Y)
-#define DUAL_FUNC_40 LT(2, KC_F17)
-#define DUAL_FUNC_41 LT(8, KC_X)
-#define DUAL_FUNC_42 LT(10, KC_F14)
-#define DUAL_FUNC_43 LT(4, KC_F15)
-#define DUAL_FUNC_44 LT(14, KC_P)
-#define DUAL_FUNC_45 LT(1, KC_3)
-#define DUAL_FUNC_46 LT(15, KC_F13)
-#define DUAL_FUNC_47 LT(6, KC_A)
-#define DUAL_FUNC_48 LT(3, KC_F9)
-#define DUAL_FUNC_49 LT(4, KC_2)
-#define DUAL_FUNC_50 LT(2, KC_N)
-#define DUAL_FUNC_51 LT(2, KC_R)
-#define DUAL_FUNC_52 LT(2, KC_F15)
-#define DUAL_FUNC_53 LT(7, KC_L)
-#define DUAL_FUNC_54 LT(4, KC_T)
-#define DUAL_FUNC_55 LT(7, KC_F15)
-#define DUAL_FUNC_56 LT(14, KC_J)
-#define DUAL_FUNC_57 LT(9, KC_9)
-#define DUAL_FUNC_58 LT(1, KC_4)
-#define DUAL_FUNC_59 LT(2, KC_F19)
-#define DUAL_FUNC_60 LT(7, KC_7)
-#define DUAL_FUNC_61 LT(4, KC_6)
-#define DUAL_FUNC_62 LT(7, KC_F2)
-#define DUAL_FUNC_63 LT(1, KC_U)
-#define DUAL_FUNC_64 LT(13, KC_F12)
+#define DUAL_FUNC_0 LT(15, KC_F18)
+#define DUAL_FUNC_1 LT(4, KC_8)
+#define DUAL_FUNC_2 LT(15, KC_N)
+#define DUAL_FUNC_3 LT(6, KC_F1)
+#define DUAL_FUNC_4 LT(4, KC_D)
+#define DUAL_FUNC_5 LT(2, KC_F)
+#define DUAL_FUNC_6 LT(7, KC_V)
+#define DUAL_FUNC_7 LT(3, KC_F19)
+#define DUAL_FUNC_8 LT(7, KC_F23)
+#define DUAL_FUNC_9 LT(6, KC_Q)
+#define DUAL_FUNC_10 LT(13, KC_U)
+#define DUAL_FUNC_11 LT(7, KC_F8)
+#define DUAL_FUNC_12 LT(8, KC_F22)
+#define DUAL_FUNC_13 LT(1, KC_2)
+#define DUAL_FUNC_14 LT(11, KC_F22)
+#define DUAL_FUNC_15 LT(1, KC_9)
+#define DUAL_FUNC_16 LT(4, KC_K)
+#define DUAL_FUNC_17 LT(7, KC_3)
+#define DUAL_FUNC_18 LT(10, KC_M)
+#define DUAL_FUNC_19 LT(6, KC_7)
+#define DUAL_FUNC_20 LT(1, KC_F7)
+#define DUAL_FUNC_21 LT(13, KC_F24)
+#define DUAL_FUNC_22 LT(2, KC_O)
+#define DUAL_FUNC_23 LT(10, KC_X)
+#define DUAL_FUNC_24 LT(8, KC_G)
+#define DUAL_FUNC_25 LT(4, KC_F13)
+#define DUAL_FUNC_26 LT(3, KC_F4)
+#define DUAL_FUNC_27 LT(8, KC_I)
+#define DUAL_FUNC_28 LT(13, KC_F17)
+#define DUAL_FUNC_29 LT(4, KC_R)
+#define DUAL_FUNC_30 LT(6, KC_W)
+#define DUAL_FUNC_31 LT(13, KC_F5)
+#define DUAL_FUNC_32 LT(2, KC_C)
+#define DUAL_FUNC_33 LT(5, KC_1)
+#define DUAL_FUNC_34 LT(7, KC_0)
+#define DUAL_FUNC_35 LT(8, KC_3)
+#define DUAL_FUNC_36 LT(2, KC_M)
+#define DUAL_FUNC_37 LT(12, KC_G)
+#define DUAL_FUNC_38 LT(14, KC_F11)
+#define DUAL_FUNC_39 LT(8, KC_8)
+#define DUAL_FUNC_40 LT(10, KC_Q)
+#define DUAL_FUNC_41 LT(3, KC_J)
+#define DUAL_FUNC_42 LT(10, KC_F8)
+#define DUAL_FUNC_43 LT(7, KC_F17)
+#define DUAL_FUNC_44 LT(3, KC_B)
+#define DUAL_FUNC_45 LT(15, KC_F6)
+#define DUAL_FUNC_46 LT(10, KC_F1)
+#define DUAL_FUNC_47 LT(2, KC_F18)
+#define DUAL_FUNC_48 LT(5, KC_8)
+#define DUAL_FUNC_49 LT(8, KC_F13)
+#define DUAL_FUNC_50 LT(6, KC_F11)
+#define DUAL_FUNC_51 LT(3, KC_9)
+#define DUAL_FUNC_52 LT(2, KC_F10)
+#define DUAL_FUNC_53 LT(8, KC_O)
+#define DUAL_FUNC_54 LT(10, KC_4)
+#define DUAL_FUNC_55 LT(5, KC_G)
+#define DUAL_FUNC_56 LT(7, KC_2)
+#define DUAL_FUNC_57 LT(2, KC_2)
+#define DUAL_FUNC_58 LT(10, KC_E)
+#define DUAL_FUNC_59 LT(14, KC_D)
+#define DUAL_FUNC_60 LT(1, KC_J)
+#define DUAL_FUNC_61 LT(5, KC_F13)
+#define DUAL_FUNC_62 LT(15, KC_F14)
+#define DUAL_FUNC_63 LT(2, KC_F1)
+#define DUAL_FUNC_64 LT(10, KC_B)
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   [0] = LAYOUT_voyager(
@@ -122,8 +157,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   ),
   [4] = LAYOUT_voyager(
     KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, 
-    KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, DUAL_FUNC_9,    KC_TRANSPARENT,                                 KC_MS_WH_UP,    KC_NO,          KC_MS_UP,       KC_NO,          KC_TRANSPARENT, KC_TRANSPARENT, 
-    KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_LEFT_SHIFT,  KC_TRANSPARENT,                                 KC_MS_WH_DOWN,  KC_MS_LEFT,     KC_MS_DOWN,     KC_MS_RIGHT,    KC_TRANSPARENT, KC_TRANSPARENT, 
+    KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_MS_WH_UP,    KC_NO,          KC_MS_UP,       KC_NO,          KC_TRANSPARENT, KC_TRANSPARENT, 
+    KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_MS_WH_DOWN,  KC_MS_LEFT,     KC_MS_DOWN,     KC_MS_RIGHT,    KC_TRANSPARENT, KC_TRANSPARENT, 
     KC_ESCAPE,      KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, TO(0),          
                                                     KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_TRANSPARENT
   ),
@@ -155,6 +190,13 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 QK_LLCK,        DUAL_FUNC_62,   DUAL_FUNC_63,   DUAL_FUNC_64,   TOGGLE_SCROLL,  KC_RIGHT_CTRL,  
                                                     KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_TRANSPARENT
   ),
+  [9] = LAYOUT_voyager(
+    COMBO_POS_0,    COMBO_POS_1,    COMBO_POS_2,    COMBO_POS_3,    COMBO_POS_4,    COMBO_POS_5,                                    KC_NO,          COMBO_POS_27,   COMBO_POS_28,   COMBO_POS_29,   KC_NO,          KC_NO,          
+    KC_NO,          COMBO_POS_7,    COMBO_POS_8,    COMBO_POS_9,    COMBO_POS_10,   COMBO_POS_11,                                   KC_NO,          COMBO_POS_33,   COMBO_POS_34,   KC_NO,          KC_NO,          KC_NO,          
+    KC_NO,          KC_NO,          COMBO_POS_14,   COMBO_POS_15,   COMBO_POS_16,   COMBO_POS_17,                                   COMBO_POS_38,   COMBO_POS_39,   COMBO_POS_40,   COMBO_POS_41,   KC_NO,          KC_NO,          
+    KC_NO,          COMBO_POS_19,   COMBO_POS_20,   COMBO_POS_21,   COMBO_POS_22,   COMBO_POS_23,                                   COMBO_POS_44,   COMBO_POS_45,   COMBO_POS_46,   COMBO_POS_47,   KC_NO,          KC_NO,          
+                                                    KC_NO,          KC_NO,                                          COMBO_POS_50,   COMBO_POS_51
+  ),
 };
 
 const char chordal_hold_layout[MATRIX_ROWS][MATRIX_COLS] PROGMEM = LAYOUT(
@@ -165,45 +207,42 @@ const char chordal_hold_layout[MATRIX_ROWS][MATRIX_COLS] PROGMEM = LAYOUT(
   '*', '*', '*', '*'
 );
 
-const uint16_t PROGMEM combo0[] = { KC_1, KC_2, COMBO_END};
-const uint16_t PROGMEM combo1[] = { KC_2, KC_3, COMBO_END};
-const uint16_t PROGMEM combo2[] = { KC_3, KC_4, COMBO_END};
-const uint16_t PROGMEM combo3[] = { KC_4, KC_5, COMBO_END};
-const uint16_t PROGMEM combo4[] = { KC_LEFT_ALT, KC_1, COMBO_END};
-const uint16_t PROGMEM combo5[] = { DUAL_FUNC_17, DUAL_FUNC_18, COMBO_END};
-const uint16_t PROGMEM combo6[] = { DUAL_FUNC_18, DUAL_FUNC_19, COMBO_END};
-const uint16_t PROGMEM combo7[] = { DUAL_FUNC_12, DUAL_FUNC_13, COMBO_END};
-const uint16_t PROGMEM combo8[] = { DUAL_FUNC_14, DUAL_FUNC_13, COMBO_END};
-const uint16_t PROGMEM combo9[] = { DUAL_FUNC_12, DUAL_FUNC_14, COMBO_END};
-const uint16_t PROGMEM combo10[] = { KC_X, KC_V, COMBO_END};
-const uint16_t PROGMEM combo11[] = { KC_S, KC_V, COMBO_END};
-const uint16_t PROGMEM combo12[] = { KC_S, KC_X, COMBO_END};
-const uint16_t PROGMEM combo13[] = { KC_F, KC_D, COMBO_END};
-const uint16_t PROGMEM combo14[] = { KC_F, KC_R, COMBO_END};
-const uint16_t PROGMEM combo15[] = { DUAL_FUNC_29, DUAL_FUNC_27, COMBO_END};
-const uint16_t PROGMEM combo16[] = { KC_DOT, KC_M, COMBO_END};
-const uint16_t PROGMEM combo17[] = { KC_KP_COMMA, KC_NUM, COMBO_END};
-const uint16_t PROGMEM combo18[] = { LCTL(KC_F1), LCTL(KC_F3), COMBO_END};
-const uint16_t PROGMEM combo19[] = { DUAL_FUNC_6, DUAL_FUNC_7, COMBO_END};
-const uint16_t PROGMEM combo20[] = { DUAL_FUNC_28, DUAL_FUNC_27, COMBO_END};
-const uint16_t PROGMEM combo21[] = { DUAL_FUNC_28, DUAL_FUNC_29, COMBO_END};
-const uint16_t PROGMEM combo22[] = { DUAL_FUNC_8, DUAL_FUNC_7, COMBO_END};
-const uint16_t PROGMEM combo23[] = { KC_X, KC_LEFT_CTRL, COMBO_END};
-const uint16_t PROGMEM combo24[] = { KC_Q, KC_E, COMBO_END};
-const uint16_t PROGMEM combo25[] = { KC_E, KC_R, COMBO_END};
-const uint16_t PROGMEM combo26[] = { MT(MOD_LSFT, KC_T), MT(MOD_RSFT, KC_N), COMBO_END};
-const uint16_t PROGMEM combo27[] = { MT(MOD_LCTL, KC_S), DUAL_FUNC_8, COMBO_END};
-const uint16_t PROGMEM combo28[] = { MT(MOD_LCTL, KC_E), DUAL_FUNC_22, COMBO_END};
-const uint16_t PROGMEM combo29[] = { KC_W, KC_ENTER, COMBO_END};
-const uint16_t PROGMEM combo30[] = { DUAL_FUNC_8, DUAL_FUNC_9, COMBO_END};
-const uint16_t PROGMEM combo31[] = { DUAL_FUNC_7, DUAL_FUNC_8, DUAL_FUNC_9, COMBO_END};
-const uint16_t PROGMEM combo32[] = { DUAL_FUNC_25, KC_D, COMBO_END};
-const uint16_t PROGMEM combo33[] = { KC_B, KC_K, COMBO_END};
-const uint16_t PROGMEM combo34[] = { MT(MOD_LSFT, KC_T), DUAL_FUNC_9, COMBO_END};
-const uint16_t PROGMEM combo35[] = { MT(MOD_RSFT, KC_N), KC_L, COMBO_END};
-const uint16_t PROGMEM combo36[] = { KC_BSPC, LT(8, KC_SPACE), COMBO_END};
-const uint16_t PROGMEM combo37[] = { KC_D, KC_E, COMBO_END};
-const uint16_t PROGMEM combo38[] = { KC_LEFT_SHIFT, DUAL_FUNC_9, COMBO_END};
+const uint16_t PROGMEM combo0[] = { COMBO_POS_1, COMBO_POS_2, COMBO_END};
+const uint16_t PROGMEM combo1[] = { COMBO_POS_2, COMBO_POS_3, COMBO_END};
+const uint16_t PROGMEM combo2[] = { COMBO_POS_3, COMBO_POS_4, COMBO_END};
+const uint16_t PROGMEM combo3[] = { COMBO_POS_4, COMBO_POS_5, COMBO_END};
+const uint16_t PROGMEM combo4[] = { COMBO_POS_0, COMBO_POS_1, COMBO_END};
+const uint16_t PROGMEM combo5[] = { COMBO_POS_27, COMBO_POS_28, COMBO_END};
+const uint16_t PROGMEM combo6[] = { COMBO_POS_28, COMBO_POS_29, COMBO_END};
+const uint16_t PROGMEM combo7[] = { COMBO_POS_20, COMBO_POS_21, COMBO_END};
+const uint16_t PROGMEM combo8[] = { COMBO_POS_22, COMBO_POS_21, COMBO_END};
+const uint16_t PROGMEM combo9[] = { COMBO_POS_20, COMBO_POS_22, COMBO_END};
+const uint16_t PROGMEM combo10[] = { COMBO_POS_20, COMBO_POS_22, COMBO_END};
+const uint16_t PROGMEM combo11[] = { COMBO_POS_21, COMBO_POS_22, COMBO_END};
+const uint16_t PROGMEM combo12[] = { COMBO_POS_21, COMBO_POS_20, COMBO_END};
+const uint16_t PROGMEM combo13[] = { COMBO_POS_17, COMBO_POS_16, COMBO_END};
+const uint16_t PROGMEM combo14[] = { COMBO_POS_17, COMBO_POS_11, COMBO_END};
+const uint16_t PROGMEM combo15[] = { COMBO_POS_47, COMBO_POS_45, COMBO_END};
+const uint16_t PROGMEM combo16[] = { COMBO_POS_47, COMBO_POS_45, COMBO_END};
+const uint16_t PROGMEM combo17[] = { COMBO_POS_14, COMBO_POS_15, COMBO_END};
+const uint16_t PROGMEM combo18[] = { COMBO_POS_7, COMBO_POS_8, COMBO_END};
+const uint16_t PROGMEM combo19[] = { COMBO_POS_46, COMBO_POS_45, COMBO_END};
+const uint16_t PROGMEM combo20[] = { COMBO_POS_46, COMBO_POS_47, COMBO_END};
+const uint16_t PROGMEM combo21[] = { COMBO_POS_9, COMBO_POS_8, COMBO_END};
+const uint16_t PROGMEM combo22[] = { COMBO_POS_20, COMBO_POS_19, COMBO_END};
+const uint16_t PROGMEM combo23[] = { COMBO_POS_8, COMBO_POS_10, COMBO_END};
+const uint16_t PROGMEM combo24[] = { COMBO_POS_10, COMBO_POS_11, COMBO_END};
+const uint16_t PROGMEM combo25[] = { COMBO_POS_16, COMBO_POS_15, COMBO_POS_14, COMBO_END};
+const uint16_t PROGMEM combo26[] = { COMBO_POS_39, COMBO_POS_40, COMBO_POS_41, COMBO_END};
+const uint16_t PROGMEM combo27[] = { COMBO_POS_15, COMBO_POS_9, COMBO_END};
+const uint16_t PROGMEM combo28[] = { COMBO_POS_40, COMBO_POS_34, COMBO_END};
+const uint16_t PROGMEM combo29[] = { COMBO_POS_9, COMBO_POS_10, COMBO_END};
+const uint16_t PROGMEM combo30[] = { COMBO_POS_8, COMBO_POS_9, COMBO_POS_10, COMBO_END};
+const uint16_t PROGMEM combo31[] = { COMBO_POS_38, COMBO_POS_17, COMBO_END};
+const uint16_t PROGMEM combo32[] = { COMBO_POS_23, COMBO_POS_44, COMBO_END};
+const uint16_t PROGMEM combo33[] = { COMBO_POS_39, COMBO_POS_33, COMBO_END};
+const uint16_t PROGMEM combo34[] = { COMBO_POS_50, COMBO_POS_51, COMBO_END};
+const uint16_t PROGMEM combo35[] = { COMBO_POS_16, COMBO_POS_10, COMBO_END};
 
 combo_t key_combos[COMBO_COUNT] = {
     COMBO(combo0, KC_6),
@@ -223,29 +262,101 @@ combo_t key_combos[COMBO_COUNT] = {
     COMBO(combo14, KC_G),
     COMBO(combo15, TT(5)),
     COMBO(combo16, OSL(5)),
-    COMBO(combo17, TO(0)),
-    COMBO(combo18, LCTL(KC_F2)),
-    COMBO(combo19, DE_AT),
-    COMBO(combo20, DE_EQL),
-    COMBO(combo21, DE_QST),
-    COMBO(combo22, DE_SS),
-    COMBO(combo23, DE_Y),
-    COMBO(combo24, KC_C),
-    COMBO(combo25, KC_T),
+    COMBO(combo17, LCTL(KC_F2)),
+    COMBO(combo18, DE_AT),
+    COMBO(combo19, DE_EQL),
+    COMBO(combo20, DE_QST),
+    COMBO(combo21, DE_SS),
+    COMBO(combo22, DE_Y),
+    COMBO(combo23, KC_C),
+    COMBO(combo24, KC_T),
+    COMBO(combo25, KC_ENTER),
     COMBO(combo26, KC_ENTER),
     COMBO(combo27, KC_LEFT_GUI),
     COMBO(combo28, KC_LEFT_GUI),
-    COMBO(combo29, KC_LEFT_GUI),
-    COMBO(combo30, LALT(KC_TAB)),
-    COMBO(combo31, LALT(LCTL(KC_TAB))),
-    COMBO(combo32, LALT(KC_SPACE)),
-    COMBO(combo33, ST_MACRO_6),
-    COMBO(combo34, KC_RIGHT_CTRL),
-    COMBO(combo35, TO(4)),
-    COMBO(combo36, KC_RIGHT_ALT),
-    COMBO(combo37, TO(0)),
-    COMBO(combo38, TO(0)),
+    COMBO(combo29, LALT(KC_TAB)),
+    COMBO(combo30, LALT(LCTL(KC_TAB))),
+    COMBO(combo31, LALT(KC_SPACE)),
+    COMBO(combo32, ST_MACRO_6),
+    COMBO(combo33, TO(4)),
+    COMBO(combo34, KC_RIGHT_ALT),
+    COMBO(combo35, TO(0)),
 };
+
+bool combo_should_trigger(uint16_t combo_index, combo_t *combo, uint16_t keycode, keyrecord_t *record) {
+    uint8_t layer = get_highest_layer(layer_state | default_layer_state);
+    switch (combo_index) {
+        case 0:
+            return layer == 0 || layer == 3;
+        case 1:
+            return layer == 0 || layer == 3;
+        case 2:
+            return layer == 0 || layer == 3;
+        case 3:
+            return layer == 0 || layer == 3;
+        case 4:
+            return layer == 0 || layer == 3;
+        case 5:
+            return layer == 0;
+        case 6:
+            return layer == 0;
+        case 7:
+            return layer == 0;
+        case 8:
+            return layer == 0;
+        case 9:
+            return layer == 0;
+        case 10:
+            return layer == 3;
+        case 11:
+            return layer == 3;
+        case 12:
+            return layer == 3;
+        case 13:
+            return layer == 3;
+        case 14:
+            return layer == 3;
+        case 15:
+            return layer == 0;
+        case 16:
+            return layer == 3;
+        case 17:
+            return layer == 6;
+        case 18:
+            return layer == 0;
+        case 19:
+            return layer == 0;
+        case 20:
+            return layer == 0;
+        case 21:
+            return layer == 0;
+        case 22:
+            return layer == 3;
+        case 23:
+            return layer == 3;
+        case 24:
+            return layer == 3;
+        case 25:
+            return layer == 0 || layer == 3 || layer == 4 || layer == 5 || layer == 8;
+        case 26:
+            return layer == 0 || layer == 3 || layer == 4 || layer == 5 || layer == 8;
+        case 29:
+            return layer == 0 || layer == 3 || layer == 4 || layer == 5 || layer == 8;
+        case 30:
+            return layer == 0 || layer == 3 || layer == 4 || layer == 5 || layer == 8;
+        case 31:
+            return layer == 0 || layer == 5;
+        case 32:
+            return layer == 0;
+        case 33:
+            return layer == 0 || layer == 3 || layer == 4 || layer == 5 || layer == 8;
+        case 34:
+            return layer == 0 || layer == 3 || layer == 4 || layer == 5 || layer == 8;
+        case 35:
+            return layer == 0 || layer == 3 || layer == 4 || layer == 5 || layer == 8;
+    }
+    return true;
+}
 
 uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
     switch (keycode) {
@@ -359,7 +470,7 @@ bool rgb_matrix_indicators_user(void) {
   if (numlock_active && biton32(layer_state) == 5) {
     RGB rgb = hsv_to_rgb_with_value((HSV) { 0, 255, 255 });
     rgb_matrix_set_color( 45, rgb.r, rgb.g, rgb.b );
-  } 
+  }
   return true;
 }
 
